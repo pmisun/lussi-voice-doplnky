@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.69.0
+
+- V aplikaci jde uložit pořadí místností, přidávat a upravovat místnosti a oblasti domu, vyhledat nová
+  zařízení a připojit výrobce.
+
 ## 0.68.0
 
 - Lussi umí v odpovědích mluvit i hlasem Lukiho, když ho domácnost zvolí.
