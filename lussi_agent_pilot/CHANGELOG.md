@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.71.0
+
+- Aplikace může v domě s Lussi core nastavit odchod z domu, sdílet přítomnost, spravovat upozornění a data dětí
+  a zobrazit strom zařízení.
+
 ## 0.70.0
 
 - Opravy a vylepšení.
