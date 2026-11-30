@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.70.0
+
+- Opravy a vylepšení.
+
 ## 0.69.0
 
 - V aplikaci jde uložit pořadí místností, přidávat a upravovat místnosti a oblasti domu, vyhledat nová
