@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.72.0
+
+- Správce může v aplikaci změnit, komu patří účet hudební služby.
+
 ## 0.71.0
 
 - Aplikace může v domě s Lussi core nastavit odchod z domu, sdílet přítomnost, spravovat upozornění a data dětí
