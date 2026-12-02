@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.73.0
+
+- V aplikaci jde přejmenovat světlo a spojit světla jedné místnosti do společného světla. Po povelu aplikace
+  ukáže, jestli světlo opravdu poslechlo.
+
 ## 0.72.0
 
 - Správce může v aplikaci změnit, komu patří účet hudební služby.
