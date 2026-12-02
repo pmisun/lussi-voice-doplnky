@@ -1,5 +1,5 @@
 name: Lussi agent (pilot)
-version: 0.74.0.245
+version: 0.75.0.247
 image: ghcr.io/pmisun/{arch}-addon-lussi-agent
 slug: lussi_agent_pilot
 description: Spojení domu s Lussi cloudem – relay na dálku a brána doma na portu 8444
@@ -30,6 +30,7 @@ hassio_role: manager
 homeassistant_api: true
 options:
   cloud_url: https://api.lussivoice.com
+  cloud_ca: ''
   bezpeci_navic: []
   bezpeci_navic_zkontrolovano: false
   detsky_agent: ''
@@ -46,6 +47,7 @@ options:
   log_level: info
 schema:
   cloud_url: url
+  cloud_ca: str?
   bezpeci_navic:
   - match(^[a-z0-9_]+\.[a-z0-9_]+$)
   bezpeci_navic_zkontrolovano: bool

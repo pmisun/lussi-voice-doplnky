@@ -2,6 +2,11 @@ configuration:
   cloud_url:
     name: Lussi cloud URL
     description: Default https://api.lussivoice.com.
+  cloud_ca:
+    name: Test cloud authority
+    description: >-
+      Test house only: PEM of the test cloud's own certificate authority. Used only for a test cloud in the
+      private network 10/8 or outside lussivoice.com; the production cloud always ignores it. Empty = system authorities.
   bezpeci_navic:
     name: Extra security
     description: Switches and scripts that open the garage door, gate or doors, unlock, or disarm the alarm. The gateway refuses and hides them.

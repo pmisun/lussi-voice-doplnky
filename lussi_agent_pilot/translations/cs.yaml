@@ -2,6 +2,11 @@ configuration:
   cloud_url:
     name: Adresa Lussi cloudu
     description: Výchozí https://api.lussivoice.com.
+  cloud_ca:
+    name: Autorita zkušebního cloudu
+    description: >-
+      Jen zkušební dům: PEM certifikátu vlastní autority zkušebního cloudu. Platí jen pro zkušební cloud
+      v soukromé síti 10/8 nebo mimo lussivoice.com; produkční cloud ji vždy ignoruje. Prázdné = systémové autority.
   bezpeci_navic:
     name: Bezpečí navíc
     description: Spínače a skripty, které otevírají vrata, bránu nebo dveře, odemykají nebo vypínají alarm. Brána je odmítne a skryje.

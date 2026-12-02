@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.75.0
+
+- Opravy a vylepšení.
+
 ## 0.74.0
 
 - Světlu jde v aplikaci nastavit plán (kdy se samo zapne a vypne) a pustit na něm scénu od výrobce.
