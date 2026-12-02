@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.74.0
+
+- Světlu jde v aplikaci nastavit plán (kdy se samo zapne a vypne) a pustit na něm scénu od výrobce.
+
 ## 0.73.0
 
 - V aplikaci jde přejmenovat světlo a spojit světla jedné místnosti do společného světla. Po povelu aplikace
