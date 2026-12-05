@@ -1,0 +1,341 @@
+# Changelog
+
+## 0.75.0
+
+- Opravy a vylepšení.
+
+## 0.74.0
+
+- Světlu jde v aplikaci nastavit plán (kdy se samo zapne a vypne) a pustit na něm scénu od výrobce.
+
+## 0.73.0
+
+- V aplikaci jde přejmenovat světlo a spojit světla jedné místnosti do společného světla. Po povelu aplikace
+  ukáže, jestli světlo opravdu poslechlo.
+
+## 0.72.0
+
+- Správce může v aplikaci změnit, komu patří účet hudební služby.
+
+## 0.71.0
+
+- Aplikace může v domě s Lussi core nastavit odchod z domu, sdílet přítomnost, spravovat upozornění a data dětí
+  a zobrazit strom zařízení.
+
+## 0.70.0
+
+- Opravy a vylepšení.
+
+## 0.69.0
+
+- V aplikaci jde uložit pořadí místností, přidávat a upravovat místnosti a oblasti domu, vyhledat nová
+  zařízení a připojit výrobce.
+
+## 0.68.0
+
+- Lussi umí v odpovědích mluvit i hlasem Lukiho, když ho domácnost zvolí.
+
+## 0.67.0
+
+- Správce domácnosti si v aplikaci vybere, kam se zálohy ukládají, přenese na nové místo dosavadní zálohy a pak
+  může smazat zálohy uložené v domě.
+
+## 0.66.0
+
+- Členové, kteří si v aplikaci zapnou „Sdílet, jestli jsem doma“, můžou domu hlásit, jestli jsou doma, i na cestách.
+
+## 0.65.0
+
+- Aplikace při zapínání režimu alarmu hned ukáže, že se režim zapíná, a pak po blocích, co se zapnulo.
+
+## 0.64.0
+
+- Správce domácnosti může v aplikaci přidat zařízení libovolného výrobce, ovládat ho a naplánovat.
+
+## 0.63.0
+
+- Správce domácnosti může v aplikaci spárovat zařízení Zigbee a u čidla uvidí graf teploty a vlhkosti.
+
+## 0.62.0
+
+- Správce domácnosti může v aplikaci přidat hlasové zařízení a nastavit, kde mu Lussi odpovídá.
+
+## 0.61.0
+
+- Opravy a vylepšení.
+
+## 0.60.0
+
+- Správce domácnosti si může doma zapnout pokročilý režim s vlastním účtem správce v Home Assistantu; podpora
+  provozovatele pro dům tím končí a návrat obnoví dům do nasazeného stavu.
+
+## 0.59.0
+
+- Google Drive nebo OneDrive pro zálohy půjde z aplikace připojit i bez Home Assistant Cloud.
+
+## 0.58.0
+
+- Správce domácnosti může v aplikaci připojit Google Drive nebo OneDrive a zapnout pravidelné zálohy domu.
+
+## 0.57.0
+
+- Správce domácnosti uvidí v aplikaci Pravidla domu (noční klid, noční přisvícení, výchozí světla).
+
+## 0.56.0
+
+- Aplikace umí u hlasového zařízení v místnosti nastavit hlasitost Lussi a vypnout mikrofon.
+
+## 0.55.0
+
+- Aplikace připojená na dálku se dočká domu i u velké instalace Home Assistantu a ukáže řadu Rádia.
+
+## 0.54.0
+
+- Aplikace připojená na dálku už nepřeruší spojení domu s Lussi, ani když je dům velký.
+
+## 0.53.0
+
+- Když se aplikace víc členů připojí naráz, žádné spojení se nezavře a ovládání se po startu rozjede rychleji.
+
+## 0.52.0
+
+- Opravy a vylepšení.
+
+## 0.51.0
+
+- Opravy a vylepšení.
+
+## 0.50.0
+
+- Opravy a vylepšení.
+
+## 0.49.0
+
+- Opravy a vylepšení.
+
+## 0.48.0
+
+- První instalace Lussi core přijme podepsaná vydání: doplněk zná veřejné klíče vydání stabilního i pilotního
+  kanálu.
+
+## 0.47.0
+
+- Opravy a vylepšení.
+
+## 0.46.0
+
+- Přechod mezi kanály Lussi agent a Lussi agent (pilot) bez nového párování: nainstaluj druhý doplněk, ve
+  starém zapni volbu Předat data druhému kanálu a pak spusť nový.
+
+## 0.45.0
+
+- Lussi agent má dva kanály: Lussi agent (stabilní) a Lussi agent (pilot) pro zkušební domy.
+- Stabilní kanál přijme jen stabilní vydání Lussi core, pilot jen pilotní.
+
+## 0.44.0
+
+- Opravy a vylepšení.
+
+## 0.43.0
+
+- Opravy a vylepšení.
+
+## 0.42.0
+
+- Opravy a vylepšení.
+
+## 0.41.1
+
+- Opravy a vylepšení.
+
+## 0.41.0
+
+- Opravy a vylepšení.
+
+## 0.40.0
+
+- Opravy a vylepšení.
+
+## 0.39.0
+
+- Opravy a vylepšení.
+
+## 0.38.0
+
+- Opravy a vylepšení.
+
+## 0.37.0
+
+- Opravy a vylepšení.
+
+## 0.36.0
+
+- Opravy a vylepšení.
+
+## 0.35.0
+
+- Opravy a vylepšení.
+
+## 0.34.1
+
+- Opravy a vylepšení.
+
+## 0.34.0
+
+- Opravy a vylepšení.
+
+## 0.33.0
+
+- Opravy a vylepšení.
+
+## 0.32.0
+
+- Opravy a vylepšení.
+
+## 0.31.0
+
+- Opravy a vylepšení.
+
+## 0.30.0
+
+- Opravy a vylepšení.
+
+## 0.29.0
+
+- Opravy a vylepšení.
+
+## 0.28.0
+
+- Opravy a vylepšení.
+
+## 0.27.0
+
+- Opravy a vylepšení.
+
+## 0.26.0
+
+- Opravy a vylepšení.
+
+## 0.25.0
+
+- Opravy a vylepšení.
+
+## 0.24.0
+
+- Opravy a vylepšení.
+
+## 0.23.0
+
+- Opravy a vylepšení.
+
+## 0.22.1
+
+- Opravy a vylepšení.
+
+## 0.22.0
+
+- Opravy a vylepšení.
+
+## 0.21.0
+
+- Opravy a vylepšení.
+
+## 0.20.0
+
+- Opravy a vylepšení.
+
+## 0.19.0
+
+- Opravy a vylepšení.
+
+## 0.18.0
+
+- Opravy a vylepšení.
+
+## 0.17.0
+
+- Opravy a vylepšení.
+
+## 0.16.0
+
+- Opravy a vylepšení.
+
+## 0.15.0
+
+- Opravy a vylepšení.
+
+## 0.14.0
+
+- Opravy a vylepšení.
+
+## 0.13.0
+
+- Opravy a vylepšení.
+
+## 0.12.1
+
+- Opravy a vylepšení.
+
+## 0.12.0
+
+- Opravy a vylepšení.
+
+## 0.11.1
+
+- Opravy a vylepšení.
+
+## 0.11.0
+
+- Opravy a vylepšení.
+
+## 0.10.3
+
+- Opravy a vylepšení.
+
+## 0.10.2
+
+- Opravy a vylepšení.
+
+## 0.10.1
+
+- Opravy a vylepšení.
+
+## 0.10.0
+
+- Opravy a vylepšení.
+
+## 0.9.0
+
+- Opravy a vylepšení.
+
+## 0.8.0
+
+- Opravy a vylepšení.
+
+## 0.7.0
+
+- Opravy a vylepšení.
+
+## 0.6.0
+
+- Opravy a vylepšení.
+
+## 0.5.0
+
+- Opravy a vylepšení.
+
+## 0.4.0
+
+- Opravy a vylepšení.
+
+## 0.3.0
+
+- Opravy a vylepšení.
+
+## 0.2.0
+
+- Opravy a vylepšení.
+
+## 0.1.0
+
+- Opravy a vylepšení.
