@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.76.0
+
+- Aplikace může ovládat dům novými příkazy Lussi core. Pravidla rolí zůstávají; zamykání z aplikace se zapisuje
+  do auditu bezpečí.
+
 ## 0.75.0
 
 - Opravy a vylepšení.
