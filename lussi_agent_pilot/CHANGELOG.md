@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.78.0
+
+- Dům je připravený na technika s omezeným přístupem: uvidí jen stav zařízení, pas domu a údržbu a po skončení
+  přístupu nic.
+
 ## 0.77.0
 
 - Pokročilý režim s vlastním účtem správce v Home Assistantu už aplikace nenabídne. Volba „Vlastníkem HA je
