@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.77.0
+
+- Pokročilý režim s vlastním účtem správce v Home Assistantu už aplikace nenabídne. Volba „Vlastníkem HA je
+  provozovatel“ zmizela, nic se nastavovat nemusí.
+
 ## 0.76.0
 
 - Aplikace může ovládat dům novými příkazy Lussi core. Pravidla rolí zůstávají; zamykání z aplikace se zapisuje
