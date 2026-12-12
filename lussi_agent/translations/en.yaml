@@ -43,9 +43,6 @@ configuration:
   predani_klic:
     name: Handover key
     description: Filled in by the agent of the other channel during the handover and deleted once taken over. Leave empty.
-  vlastnik_provozovatel:
-    name: HA owner is the operator
-    description: Turn on only in a home where the Home Assistant owner account belongs to the Lussi Voice operator although the setup wizard did not create it. Otherwise a home owned by the household runs in advanced mode.
   log_level:
     name: Log level
 network:

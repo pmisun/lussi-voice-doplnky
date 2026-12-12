@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.78.0
+
+- Dům je připravený na technika s omezeným přístupem: uvidí jen stav zařízení, pas domu a údržbu a po skončení
+  přístupu nic.
+
+## 0.77.0
+
+- Pokročilý režim s vlastním účtem správce v Home Assistantu už aplikace nenabídne. Volba „Vlastníkem HA je
+  provozovatel“ zmizela, nic se nastavovat nemusí.
+
+## 0.76.0
+
+- Aplikace může ovládat dům novými příkazy Lussi core. Pravidla rolí zůstávají; zamykání z aplikace se zapisuje
+  do auditu bezpečí.
+
 ## 0.75.0
 
 - Opravy a vylepšení.

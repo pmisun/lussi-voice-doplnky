@@ -43,9 +43,6 @@ configuration:
   predani_klic:
     name: Klíč předání
     description: Vyplní ho sám agent druhého kanálu při předání a po převzetí ho smaže. Nevyplňuj.
-  vlastnik_provozovatel:
-    name: Vlastníkem HA je provozovatel
-    description: Zapni jen v domě, kde účet vlastníka Home Assistantu patří provozovateli Lussi Voice, i když ho nezaložil průvodce instalací. Jinak dům, kde je vlastníkem domácnost, běží v pokročilém režimu.
   log_level:
     name: Úroveň logu
 network:
