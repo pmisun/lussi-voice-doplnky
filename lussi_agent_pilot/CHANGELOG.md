@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.79.0
+
+- Lussi agent už neodmítá přiřazení čidel k částem alarmu ani obnovení hudebního účtu z aplikace (doma i na
+  dálku); funkce začnou fungovat, jakmile je bude umět i dům.
+
 ## 0.78.0
 
 - Dům je připravený na technika s omezeným přístupem: uvidí jen stav zařízení, pas domu a údržbu a po skončení
