@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.81.0
+
+- Seznamy (třeba nákupní) se v aplikaci znovu živě aktualizují i u seznamů, které aplikace odebírá přes Lussi.
+
 ## 0.80.0
 
 - V logu doplňku je u odmítnuté zprávy vidět role člena, což usnadní hledání chyb v oprávněních.
