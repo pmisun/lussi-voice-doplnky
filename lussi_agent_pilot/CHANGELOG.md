@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.80.0
+
+- V logu doplňku je u odmítnuté zprávy vidět role člena, což usnadní hledání chyb v oprávněních.
+
 ## 0.79.0
 
 - Lussi agent už neodmítá přiřazení čidel k částem alarmu ani obnovení hudebního účtu z aplikace (doma i na
