@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.82.0
+
+- Dům s jednou domácností funguje beze změny. Doplněk se připravuje na bytové domy, kde jedna centrála
+  obslouží víc domácností a každá vidí jen svoje.
+
 ## 0.81.0
 
 - Seznamy (třeba nákupní) se v aplikaci znovu živě aktualizují i u seznamů, které aplikace odebírá přes Lussi.
