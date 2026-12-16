@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.83.0
+
+- Nový doplněk Lussi agent (zmrazený) pro pilotní domy, které jedou na pevné ověřené verzi a dostávají jen
+  opravy.
+
 ## 0.82.0
 
 - Dům s jednou domácností funguje beze změny. Doplněk se připravuje na bytové domy, kde jedna centrála
