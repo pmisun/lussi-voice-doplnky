@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.83.0
+
+- Nový doplněk Lussi agent (zmrazený) pro pilotní domy, které jedou na pevné ověřené verzi a dostávají jen
+  opravy.
+
+## 0.82.0
+
+- Dům s jednou domácností funguje beze změny. Doplněk se připravuje na bytové domy, kde jedna centrála
+  obslouží víc domácností a každá vidí jen svoje.
+
+## 0.81.0
+
+- Seznamy (třeba nákupní) se v aplikaci znovu živě aktualizují i u seznamů, které aplikace odebírá přes Lussi.
+
+## 0.80.0
+
+- V logu doplňku je u odmítnuté zprávy vidět role člena, což usnadní hledání chyb v oprávněních.
+
+## 0.79.0
+
+- Lussi agent už neodmítá přiřazení čidel k částem alarmu ani obnovení hudebního účtu z aplikace (doma i na
+  dálku); funkce začnou fungovat, jakmile je bude umět i dům.
+
 ## 0.78.0
 
 - Dům je připravený na technika s omezeným přístupem: uvidí jen stav zařízení, pas domu a údržbu a po skončení

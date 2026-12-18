@@ -1,5 +1,5 @@
 name: Lussi agent
-version: 0.78.0
+version: 0.83.0
 image: ghcr.io/pmisun/{arch}-addon-lussi-agent
 slug: lussi_agent
 description: Spojení domu s Lussi cloudem – relay na dálku a brána doma na portu 8444
