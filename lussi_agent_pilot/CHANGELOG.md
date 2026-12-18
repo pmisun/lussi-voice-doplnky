@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.84.0
+
+- Hlas Lussi může na hlasových satelitech znít v plné kvalitě 24 kHz, až to podpoří i Lussi core.
+
 ## 0.83.0
 
 - Nový doplněk Lussi agent (zmrazený) pro pilotní domy, které jedou na pevné ověřené verzi a dostávají jen
