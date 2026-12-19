@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.91.0
+
+- Provozovatel uvidí, že se Supervisor centrály sám aktualizoval, a když něco přestane fungovat, pozná, jestli
+  za tím je nová verze Home Assistantu.
+
 ## 0.90.0
 
 - Aplikace při otevření domu a procházení místností už nenaráží na limit centrály, takže se údaje místností
