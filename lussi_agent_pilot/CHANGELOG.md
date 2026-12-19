@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.87.0
+
+- Lussi core dostane adresy a tokeny agenta sama, bez úprav `secrets.yaml`.
+- Dětský agent a úlohy AI v domě bez vlastního klíče Anthropic běží přes Lussi cloud. Limity hlídá cloud podle
+  domácnosti.
+
+## 0.86.0
+
+- Dům bez vlastního klíče k převodu řeči může mluvit s Lussi přes Lussi cloud. Limity hlídá cloud podle domácnosti.
+
+## 0.85.2
+
+- Obrazovka Zařízení bez místnosti v aplikaci se načte i přes Lussi agenta.
+
+## 0.85.1
+
+- Když centrálu přepojíš do jiného portu nebo dostane od routeru jinou adresu, aplikace ji doma najde do minuty
+  bez restartu.
+
 ## 0.85.0
 
 - Technik Lussi může po tvém schválení tunelu na dálku přečíst logy, restartovat doplňky a stáhnout diagnostiku
