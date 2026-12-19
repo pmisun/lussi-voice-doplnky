@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.84.1
+
+- Když centrálu připojíš do jiné sítě, aplikace ji doma najde do minuty.
+- Zálohy na Google Drive nebo OneDrive obsahují i doplňky, takže z nich jde obnovit celá centrála.
+
 ## 0.84.0
 
 - Hlas Lussi může na hlasových satelitech znít v plné kvalitě 24 kHz, až to podpoří i Lussi core.
