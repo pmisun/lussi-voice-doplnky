@@ -30,7 +30,7 @@ configuration:
     description: A new value (e.g. today's date) and an add-on restart pin the printer certificate again. Only after replacing or resetting the printer.
   servis_tunel_cil:
     name: Service tunnel target
-    description: Address of the SSH add-on in the add-on network (host:port), or the HA web (homeassistant:8123) for customers without SSH, for the Lussi technician's service tunnel. Empty = tunnel off. Never port 22222. Set by the coordinator during installation.
+    description: Address of the SSH add-on in the add-on network (host:port), or the HA web (homeassistant:8123) for customers without SSH, for the Lussi technician's service tunnel. Empty = service SSH managed by the agent (no port on the network, runs only during an approved tunnel). Never port 22222. Usually leave empty.
   servis_doplnky:
     name: Add-ons for service
     description: Slugs of add-ons the Lussi technician may restart and read the log of during an approved service session. Set by the coordinator.

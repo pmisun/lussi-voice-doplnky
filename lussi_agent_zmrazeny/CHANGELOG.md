@@ -1,5 +1,47 @@
 # Changelog
 
+## 0.89.0
+
+- Technik Lussi se k centrále připojí jen tunelem, který schválíš v aplikaci, a jen na dobu jeho okna. Doplněk
+  SSH nemá port do sítě domu a mimo okno neběží.
+
+## 0.88.0
+
+- Opravy a vylepšení.
+
+## 0.87.0
+
+- Lussi core dostane adresy a tokeny agenta sama, bez úprav `secrets.yaml`.
+- Dětský agent a úlohy AI v domě bez vlastního klíče Anthropic běží přes Lussi cloud. Limity hlídá cloud podle
+  domácnosti.
+
+## 0.86.0
+
+- Dům bez vlastního klíče k převodu řeči může mluvit s Lussi přes Lussi cloud. Limity hlídá cloud podle domácnosti.
+
+## 0.85.2
+
+- Obrazovka Zařízení bez místnosti v aplikaci se načte i přes Lussi agenta.
+
+## 0.85.1
+
+- Když centrálu přepojíš do jiného portu nebo dostane od routeru jinou adresu, aplikace ji doma najde do minuty
+  bez restartu.
+
+## 0.85.0
+
+- Technik Lussi může po tvém schválení tunelu na dálku přečíst logy, restartovat doplňky a stáhnout diagnostiku
+  bez nastavování na centrále. SSH běží jen po dobu schváleného tunelu a do sítě domu nemá port.
+
+## 0.84.1
+
+- Když centrálu připojíš do jiné sítě, aplikace ji doma najde do minuty.
+- Zálohy na Google Drive nebo OneDrive obsahují i doplňky, takže z nich jde obnovit celá centrála.
+
+## 0.84.0
+
+- Hlas Lussi může na hlasových satelitech znít v plné kvalitě 24 kHz, až to podpoří i Lussi core.
+
 ## 0.83.0
 
 - Nový doplněk Lussi agent (zmrazený) pro pilotní domy, které jedou na pevné ověřené verzi a dostávají jen

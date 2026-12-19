@@ -1,5 +1,5 @@
 name: Lussi agent (zmrazený)
-version: 0.83.0.273
+version: 0.89.0.299
 image: ghcr.io/pmisun/{arch}-addon-lussi-agent
 slug: lussi_agent_zmrazeny
 description: Spojení domu s Lussi cloudem – relay na dálku a brána doma na portu 8444
@@ -26,6 +26,8 @@ map:
   read_only: false
 hassio_api: true
 hassio_role: manager
+discovery:
+- naboo
 homeassistant_api: true
 options:
   cloud_url: https://api.lussivoice.com
