@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.90.0
+
+- Aplikace při otevření domu a procházení místností už nenaráží na limit centrály, takže se údaje místností
+  načtou celé a spojení se zbytečně neobnovuje.
+
 ## 0.89.0
 
 - Technik Lussi se k centrále připojí jen tunelem, který schválíš v aplikaci, a jen na dobu jeho okna. Doplněk
