@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.89.0
+
+- Technik Lussi se k centrále připojí jen tunelem, který schválíš v aplikaci, a jen na dobu jeho okna. Doplněk
+  SSH nemá port do sítě domu a mimo okno neběží.
+
 ## 0.88.0
 
 - Opravy a vylepšení.
