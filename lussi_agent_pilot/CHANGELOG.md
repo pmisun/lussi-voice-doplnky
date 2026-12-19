@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.88.0
+
+- Opravy a vylepšení.
+
 ## 0.87.0
 
 - Lussi core dostane adresy a tokeny agenta sama, bez úprav `secrets.yaml`.
