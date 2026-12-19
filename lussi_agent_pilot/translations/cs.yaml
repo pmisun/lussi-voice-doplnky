@@ -30,7 +30,7 @@ configuration:
     description: Nová hodnota (např. dnešní datum) a restart doplňku připne certifikát tiskárny znovu. Jen po výměně nebo resetu tiskárny.
   servis_tunel_cil:
     name: Cíl servisního tunelu
-    description: Adresa doplňku SSH ve vnitřní síti doplňků (host:port), u zákazníků bez SSH web HA (homeassistant:8123), kam vede servisní tunel technika Lussi. Prázdné = tunel vypnutý. Port 22222 nikdy. Vyplní koordinátor při instalaci.
+    description: Adresa doplňku SSH ve vnitřní síti doplňků (host:port), u zákazníků bez SSH web HA (homeassistant:8123), kam vede servisní tunel technika Lussi. Prázdné = servisní SSH, které spravuje agent (bez portu do sítě, běží jen v okně schváleného tunelu). Port 22222 nikdy. Obvykle nechat prázdné.
   servis_doplnky:
     name: Doplňky pro servis
     description: Slugy doplňků, které smí technik Lussi ve schváleném servisu restartovat a číst jejich log (např. Lussi agent, Music Assistant). Vyplní koordinátor.

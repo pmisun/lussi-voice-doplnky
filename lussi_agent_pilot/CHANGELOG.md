@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.85.0
+
+- Technik Lussi může po tvém schválení tunelu na dálku přečíst logy, restartovat doplňky a stáhnout diagnostiku
+  bez nastavování na centrále. SSH běží jen po dobu schváleného tunelu a do sítě domu nemá port.
+
 ## 0.84.1
 
 - Když centrálu připojíš do jiné sítě, aplikace ji doma najde do minuty.
