@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.91.1
+
+- Po restartu Lussi core dostane dům aktuální seznam členů do pár minut, ne až za hodinu.
+
 ## 0.91.0
 
 - Provozovatel uvidí, že se Supervisor centrály sám aktualizoval, a když něco přestane fungovat, pozná, jestli
