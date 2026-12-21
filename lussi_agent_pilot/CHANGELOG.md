@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.91.2
+
+- Během schváleného servisního tunelu je na centrále otevřený port 22022, na kterém se ale nikdo z domácí
+  sítě nepřihlásí. Po konci tunelu se port zavře.
+
 ## 0.91.1
 
 - Po restartu Lussi core dostane dům aktuální seznam členů do pár minut, ne až za hodinu.
