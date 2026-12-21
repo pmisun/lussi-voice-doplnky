@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.92.0
+
+- Dítě může psát Lussi v aplikaci bez nastavení doplňku, jakmile dům má Lussi pro děti. Do té doby mu aplikace
+  řekne, že Lussi pro děti teď nejede.
+
 ## 0.91.2
 
 - Během schváleného servisního tunelu je na centrále otevřený port 22022, na kterém se ale nikdo z domácí

@@ -15,7 +15,7 @@ configuration:
     description: Seznam bezpečí navíc je úplný (i prázdný). Dokud není zaškrtnuté, brána spínače, skripty a tlačítka nepustí nikomu.
   detsky_agent:
     name: Dětský agent
-    description: Agent konverzace dětského pokoje (conversation.…). Když dítě píše Lussi v aplikaci, odpovídá vždy on. Prázdné = dítě Lussi z aplikace nepíše.
+    description: Jen přebití dětského agenta (conversation.…). Prázdné = Lussi pro děti z Lussi core (conversation.lussi_deti). Když dítě píše Lussi v aplikaci, odpovídá vždy dětský agent, nikdy agent dospělých.
   televize:
     name: Televize
     description: Televize Naboo (media_player.…). Dítě a host s místnostmi ji z aplikace ovládají, jen když je v jejich místnostech. Prázdné = dům televizi Naboo nemá.
