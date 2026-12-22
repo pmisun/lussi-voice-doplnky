@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.103.0
+
+- Příprava na bezpečnější připojení Google Drive a OneDrive: přístup potvrdí telefon, který se přihlásil. Zatím je
+  vypnutá a nic se nemění.
+
 ## 0.102.1
 
 - Host v aplikaci neuvidí půdorys domu a dítě na něm uvidí jen zařízení svých místností.
