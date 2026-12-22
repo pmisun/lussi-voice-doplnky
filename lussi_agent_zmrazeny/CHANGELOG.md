@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.95.1
+
+- Host už nemůže Lussi psát ani s ní mluvit z aplikace. Lussi by jinak splnila i povel pro místnosti, do
+  kterých host přístup nemá.
+
 ## 0.95.0
 
 - Lussi v domě umí hledat v Apple Music a roboti se můžou přihlásit ke knihovně kartiček přes Lussi cloud.
