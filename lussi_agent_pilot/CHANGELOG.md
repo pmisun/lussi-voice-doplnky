@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.95.0
+
+- Lussi v domě umí hledat v Apple Music a roboti se můžou přihlásit ke knihovně kartiček přes Lussi cloud.
+
 ## 0.94.0
 
 - Dům bez vlastního klíče pro upozornění je může posílat do telefonů členů přes Lussi cloud. Telefon k tomu
