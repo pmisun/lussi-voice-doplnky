@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.102.0
+
+- Příprava na připojení aplikace doma bez internetu. Zatím je vypnutá a nic se nemění.
+
 ## 0.101.0
 
 - Názvy světel, zásuvek a dalších prvků jde změnit přímo v aplikaci. Smí to jen správce domu.
