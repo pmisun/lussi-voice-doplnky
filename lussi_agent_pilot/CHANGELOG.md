@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.102.1
+
+- Host v aplikaci neuvidí půdorys domu a dítě na něm uvidí jen zařízení svých místností.
+
 ## 0.102.0
 
 - Příprava na připojení aplikace doma bez internetu. Zatím je vypnutá a nic se nemění.
