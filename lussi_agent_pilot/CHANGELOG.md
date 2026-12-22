@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.99.0
+
+- Po výpadku internetu nebo proudu, s plným diskem i se špatně nastavenými hodinami se dům vrátí do normálu sám.
+
 ## 0.98.0
 
 - Dům umí odkaz pro hosta, který ukáže jen vybraná zařízení, a odkaz jen ke čtení. V aplikaci se tahle volba
