@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.96.2
+
+- Host v aplikaci nedostane seznam hlasových linek a hlasových zařízení domu.
+
+## 0.96.1
+
+- Host už v aplikaci nevidí kamery, kdo je doma, polohu telefonů ani kalendáře a nechodí mu upozornění domu.
+- Dítě nevidí kamery ani polohu.
+- Spínač, scéna nebo skript, který ovládá vrata, zámek nebo alarm, nejde z aplikace spustit ani novou cestou.
+  Dokud v nastavení doplňku nepotvrdíš, že seznam bezpečí navíc je úplný, jdou z aplikace jen spínače, které
+  správce převzal do Lussi.
+
+## 0.96.0
+
+- Beze změny, příprava na stránku pro hosta.
+
 ## 0.95.1
 
 - Host už nemůže Lussi psát ani s ní mluvit z aplikace. Lussi by jinak splnila i povel pro místnosti, do
