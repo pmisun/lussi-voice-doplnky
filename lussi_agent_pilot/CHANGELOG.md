@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.94.0
+
+- Dům bez vlastního klíče pro upozornění je může posílat do telefonů členů přes Lussi cloud. Telefon k tomu
+  potřebuje verzi aplikace, která se k upozorněním přes cloud umí přihlásit.
+
 ## 0.93.0
 
 - Po přechodu na jiný kanál doplňku hlas dál používá nový doplněk, i když starý ještě zůstává nainstalovaný.
