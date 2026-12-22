@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.101.0
+
+- Názvy světel, zásuvek a dalších prvků jde změnit přímo v aplikaci. Smí to jen správce domu.
+
 ## 0.100.0
 
 - Doplněk si sám zapne volbu Watchdog, aby ho Home Assistant po pádu znovu spustil. Vypnout ji jde v nastavení
