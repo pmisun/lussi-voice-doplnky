@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.98.0
+
+- Dům umí odkaz pro hosta, který ukáže jen vybraná zařízení, a odkaz jen ke čtení. V aplikaci se tahle volba
+  objeví s její novější verzí.
+
+## 0.97.0
+
+- Půdorys domu uvidí v aplikaci i ostatní členové, dítě a host jen své místnosti. Kreslit ho může dál jen
+  správce. Potřebuje novější Lussi v domě.
+
 ## 0.96.2
 
 - Host v aplikaci nedostane seznam hlasových linek a hlasových zařízení domu.
