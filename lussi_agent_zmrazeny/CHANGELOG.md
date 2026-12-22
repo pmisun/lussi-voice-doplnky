@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.95.0
+
+- Lussi v domě umí hledat v Apple Music a roboti se můžou přihlásit ke knihovně kartiček přes Lussi cloud.
+
+## 0.94.0
+
+- Dům bez vlastního klíče pro upozornění je může posílat do telefonů členů přes Lussi cloud. Telefon k tomu
+  potřebuje verzi aplikace, která se k upozorněním přes cloud umí přihlásit.
+
+## 0.93.0
+
+- Po přechodu na jiný kanál doplňku hlas dál používá nový doplněk, i když starý ještě zůstává nainstalovaný.
+
+## 0.92.0
+
+- Dítě může psát Lussi v aplikaci bez nastavení doplňku, jakmile dům má Lussi pro děti. Do té doby mu aplikace
+  řekne, že Lussi pro děti teď nejede.
+
+## 0.91.2
+
+- Během schváleného servisního tunelu je na centrále otevřený port 22022, na kterém se ale nikdo z domácí
+  sítě nepřihlásí. Po konci tunelu se port zavře.
+
+## 0.91.1
+
+- Po restartu Lussi core dostane dům aktuální seznam členů do pár minut, ne až za hodinu.
+
+## 0.91.0
+
+- Provozovatel uvidí, že se Supervisor centrály sám aktualizoval, a když něco přestane fungovat, pozná, jestli
+  za tím je nová verze Home Assistantu.
+
 ## 0.90.0
 
 - Aplikace při otevření domu a procházení místností už nenaráží na limit centrály, takže se údaje místností

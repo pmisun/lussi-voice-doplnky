@@ -15,7 +15,7 @@ configuration:
     description: The extra security list is complete (even if empty). Until this is ticked, the gateway lets no one control switches, scripts or buttons.
   detsky_agent:
     name: Child agent
-    description: Conversation agent of the child's room (conversation.…). When a child writes to Lussi in the app, it always answers. Empty = the child cannot write to Lussi from the app.
+    description: Only overrides the child agent (conversation.…). Empty = Lussi for children from Lussi core (conversation.lussi_deti). When a child writes to Lussi in the app, the child agent always answers, never the adults' agent.
   televize:
     name: Television
     description: Naboo television (media_player.…). A child and a guest with rooms control it from the app only when it is in their rooms. Empty = the home has no Naboo television.
