@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.93.0
+
+- Po přechodu na jiný kanál doplňku hlas dál používá nový doplněk, i když starý ještě zůstává nainstalovaný.
+
 ## 0.92.0
 
 - Dítě může psát Lussi v aplikaci bez nastavení doplňku, jakmile dům má Lussi pro děti. Do té doby mu aplikace
