@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.96.2
+
+- Host v aplikaci nedostane seznam hlasových linek a hlasových zařízení domu.
+
 ## 0.96.1
 
 - Host už v aplikaci nevidí kamery, kdo je doma, polohu telefonů ani kalendáře a nechodí mu upozornění domu.
