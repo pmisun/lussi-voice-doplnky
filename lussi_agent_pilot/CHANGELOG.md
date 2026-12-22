@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.100.0
+
+- Doplněk si sám zapne volbu Watchdog, aby ho Home Assistant po pádu znovu spustil. Vypnout ji jde v nastavení
+  doplňku.
+
 ## 0.99.0
 
 - Po výpadku internetu nebo proudu, s plným diskem i se špatně nastavenými hodinami se dům vrátí do normálu sám.
