@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.104.1
+
+- Na nové centrále má správce svá práva hned po instalaci, restart Lussi agenta už není potřeba.
+
+## 0.104.0
+
+- Noční režim hlasového zařízení půjde nastavit z aplikace i přes Lussi agenta. Potřebuje novější verzi aplikace
+  a Lussi core.
+
+## 0.103.0
+
+- Příprava na bezpečnější připojení Google Drive a OneDrive: přístup potvrdí telefon, který se přihlásil. Zatím je
+  vypnutá a nic se nemění.
+
+## 0.102.1
+
+- Host v aplikaci neuvidí půdorys domu a dítě na něm uvidí jen zařízení svých místností.
+
+## 0.102.0
+
+- Příprava na připojení aplikace doma bez internetu. Zatím je vypnutá a nic se nemění.
+
+## 0.101.0
+
+- Názvy světel, zásuvek a dalších prvků jde změnit přímo v aplikaci. Smí to jen správce domu.
+
+## 0.100.0
+
+- Doplněk si sám zapne volbu Watchdog, aby ho Home Assistant po pádu znovu spustil. Vypnout ji jde v nastavení
+  doplňku.
+
 ## 0.99.0
 
 - Po výpadku internetu nebo proudu, s plným diskem i se špatně nastavenými hodinami se dům vrátí do normálu sám.
