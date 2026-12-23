@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.104.1
+
+- Na nové centrále má správce svá práva hned po instalaci, restart Lussi agenta už není potřeba.
+
 ## 0.104.0
 
 - Noční režim hlasového zařízení půjde nastavit z aplikace i přes Lussi agenta. Potřebuje novější verzi aplikace
