@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.104.0
+
+- Noční režim hlasového zařízení půjde nastavit z aplikace i přes Lussi agenta. Potřebuje novější verzi aplikace
+  a Lussi core.
+
 ## 0.103.0
 
 - Příprava na bezpečnější připojení Google Drive a OneDrive: přístup potvrdí telefon, který se přihlásil. Zatím je
