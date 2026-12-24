@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.104.2
+
+- Když se propojení nového člena s domem přeruší, třeba restartem, Lussi ho dokončí sama.
+
 ## 0.104.1
 
 - Na nové centrále má správce svá práva hned po instalaci, restart Lussi agenta už není potřeba.
