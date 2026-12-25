@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.105.0
+
+- V detailu televize půjde použít ovladač, vypnout jen obrazovku a vybrat aplikaci i na další televizi v domě.
+- Když si dům není jistý, jestli dva záznamy patří jedné televizi, zeptá se správce a odpověď si zapamatuje.
+
 ## 0.104.2
 
 - Když se propojení nového člena s domem přeruší, třeba restartem, Lussi ho dokončí sama.
