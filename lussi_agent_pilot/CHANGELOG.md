@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.106.0
+
+- Světla v místnosti půjdou z aplikace nastavit tak, aby svítila podle obrazu televize.
+
 ## 0.105.0
 
 - V detailu televize půjde použít ovladač, vypnout jen obrazovku a vybrat aplikaci i na další televizi v domě.
