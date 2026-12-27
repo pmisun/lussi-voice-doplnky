@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.107.0
+
+- Aplikace umí přes Lussi ukázat, co je v domě zapnuté, a vypnout to, doma i na dálku. Každý vidí jen to, co smí.
+- Když je mezi zapnutými věcmi něco, co patří k bezpečí domu, „vypnout všechno“ neproběhne a věci se vypínají
+  po jedné.
+
 ## 0.106.0
 
 - Světla v místnosti půjdou z aplikace nastavit tak, aby svítila podle obrazu televize.
