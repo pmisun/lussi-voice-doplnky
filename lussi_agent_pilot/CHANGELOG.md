@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.109.0
+
+- Rolety jde v aplikaci spojit do skupiny a ovládat najednou také přes Lussi, doma i na dálku. Skupiny zakládá
+  správce, dítě ovládá jen skupinu ve svých místnostech.
+- Zařízení, která domácnost nepotřebuje vidět, může správce a dospělý v aplikaci skrýt.
+
 ## 0.108.0
 
 - Návrhy rutin od Lussi jde v aplikaci přečíst, zapnout, upravit i odmítnout také přes Lussi, doma i na dálku. Smí to
