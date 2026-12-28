@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.108.0
+
+- Návrhy rutin od Lussi jde v aplikaci přečíst, zapnout, upravit i odmítnout také přes Lussi, doma i na dálku. Smí to
+  správce a dospělý.
+
 ## 0.107.0
 
 - Aplikace umí přes Lussi ukázat, co je v domě zapnuté, a vypnout to, doma i na dálku. Každý vidí jen to, co smí.
