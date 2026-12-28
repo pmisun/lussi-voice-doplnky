@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.110.0
+
+- U zásuvky, spínače nebo ventilátoru jde v aplikaci nastavit, jak běží, také přes Lussi, doma i na dálku. Podle toho
+  „vypni všechno“ pozná, co má nechat zapnuté. Nastavuje to jen správce.
+
 ## 0.109.0
 
 - Rolety jde v aplikaci spojit do skupiny a ovládat najednou také přes Lussi, doma i na dálku. Skupiny zakládá
