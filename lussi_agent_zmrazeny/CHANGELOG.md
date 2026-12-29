@@ -1,5 +1,40 @@
 # Changelog
 
+## 0.110.0
+
+- U zásuvky, spínače nebo ventilátoru jde v aplikaci nastavit, jak běží, také přes Lussi, doma i na dálku. Podle toho
+  „vypni všechno“ pozná, co má nechat zapnuté. Nastavuje to jen správce.
+
+## 0.109.0
+
+- Rolety jde v aplikaci spojit do skupiny a ovládat najednou také přes Lussi, doma i na dálku. Skupiny zakládá
+  správce, dítě ovládá jen skupinu ve svých místnostech.
+- Zařízení, která domácnost nepotřebuje vidět, může správce a dospělý v aplikaci skrýt.
+
+## 0.108.0
+
+- Návrhy rutin od Lussi jde v aplikaci přečíst, zapnout, upravit i odmítnout také přes Lussi, doma i na dálku. Smí to
+  správce a dospělý.
+
+## 0.107.0
+
+- Aplikace umí přes Lussi ukázat, co je v domě zapnuté, a vypnout to, doma i na dálku. Každý vidí jen to, co smí.
+- Když je mezi zapnutými věcmi něco, co patří k bezpečí domu, „vypnout všechno“ neproběhne a věci se vypínají
+  po jedné.
+
+## 0.106.0
+
+- Světla v místnosti půjdou z aplikace nastavit tak, aby svítila podle obrazu televize.
+
+## 0.105.0
+
+- V detailu televize půjde použít ovladač, vypnout jen obrazovku a vybrat aplikaci i na další televizi v domě.
+- Když si dům není jistý, jestli dva záznamy patří jedné televizi, zeptá se správce a odpověď si zapamatuje.
+
+## 0.104.2
+
+- Když se propojení nového člena s domem přeruší, třeba restartem, Lussi ho dokončí sama.
+
 ## 0.104.1
 
 - Na nové centrále má správce svá práva hned po instalaci, restart Lussi agenta už není potřeba.
