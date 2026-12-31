@@ -15,7 +15,7 @@ configuration:
     description: Seznam bezpečí navíc je úplný (i prázdný). Dokud není zaškrtnuté, brána spínače, skripty a tlačítka nepustí nikomu.
   detsky_agent:
     name: Dětský agent
-    description: Agent konverzace dětského pokoje (conversation.…). Když dítě píše Lussi v aplikaci, odpovídá vždy on. Prázdné = dítě Lussi z aplikace nepíše.
+    description: Jen přebití dětského agenta (conversation.…). Prázdné = Lussi pro děti z Lussi core (conversation.lussi_deti). Když dítě píše Lussi v aplikaci, odpovídá vždy dětský agent, nikdy agent dospělých.
   televize:
     name: Televize
     description: Televize Naboo (media_player.…). Dítě a host s místnostmi ji z aplikace ovládají, jen když je v jejich místnostech. Prázdné = dům televizi Naboo nemá.
@@ -30,7 +30,7 @@ configuration:
     description: Nová hodnota (např. dnešní datum) a restart doplňku připne certifikát tiskárny znovu. Jen po výměně nebo resetu tiskárny.
   servis_tunel_cil:
     name: Cíl servisního tunelu
-    description: Adresa doplňku SSH ve vnitřní síti doplňků (host:port), u zákazníků bez SSH web HA (homeassistant:8123), kam vede servisní tunel technika Lussi. Prázdné = tunel vypnutý. Port 22222 nikdy. Vyplní koordinátor při instalaci.
+    description: Adresa doplňku SSH ve vnitřní síti doplňků (host:port), u zákazníků bez SSH web HA (homeassistant:8123), kam vede servisní tunel technika Lussi. Prázdné = servisní SSH, které spravuje agent (bez portu do sítě, běží jen v okně schváleného tunelu). Port 22222 nikdy. Obvykle nechat prázdné.
   servis_doplnky:
     name: Doplňky pro servis
     description: Slugy doplňků, které smí technik Lussi ve schváleném servisu restartovat a číst jejich log (např. Lussi agent, Music Assistant). Vyplní koordinátor.

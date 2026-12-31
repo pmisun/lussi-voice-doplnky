@@ -1,5 +1,185 @@
 # Changelog
 
+## 0.110.0
+
+- U zásuvky, spínače nebo ventilátoru jde v aplikaci nastavit, jak běží, také přes Lussi, doma i na dálku. Podle toho
+  „vypni všechno“ pozná, co má nechat zapnuté. Nastavuje to jen správce.
+
+## 0.109.0
+
+- Rolety jde v aplikaci spojit do skupiny a ovládat najednou také přes Lussi, doma i na dálku. Skupiny zakládá
+  správce, dítě ovládá jen skupinu ve svých místnostech.
+- Zařízení, která domácnost nepotřebuje vidět, může správce a dospělý v aplikaci skrýt.
+
+## 0.108.0
+
+- Návrhy rutin od Lussi jde v aplikaci přečíst, zapnout, upravit i odmítnout také přes Lussi, doma i na dálku. Smí to
+  správce a dospělý.
+
+## 0.107.0
+
+- Aplikace umí přes Lussi ukázat, co je v domě zapnuté, a vypnout to, doma i na dálku. Každý vidí jen to, co smí.
+- Když je mezi zapnutými věcmi něco, co patří k bezpečí domu, „vypnout všechno“ neproběhne a věci se vypínají
+  po jedné.
+
+## 0.106.0
+
+- Světla v místnosti půjdou z aplikace nastavit tak, aby svítila podle obrazu televize.
+
+## 0.105.0
+
+- V detailu televize půjde použít ovladač, vypnout jen obrazovku a vybrat aplikaci i na další televizi v domě.
+- Když si dům není jistý, jestli dva záznamy patří jedné televizi, zeptá se správce a odpověď si zapamatuje.
+
+## 0.104.2
+
+- Když se propojení nového člena s domem přeruší, třeba restartem, Lussi ho dokončí sama.
+
+## 0.104.1
+
+- Na nové centrále má správce svá práva hned po instalaci, restart Lussi agenta už není potřeba.
+
+## 0.104.0
+
+- Noční režim hlasového zařízení půjde nastavit z aplikace i přes Lussi agenta. Potřebuje novější verzi aplikace
+  a Lussi core.
+
+## 0.103.0
+
+- Příprava na bezpečnější připojení Google Drive a OneDrive: přístup potvrdí telefon, který se přihlásil. Zatím je
+  vypnutá a nic se nemění.
+
+## 0.102.1
+
+- Host v aplikaci neuvidí půdorys domu a dítě na něm uvidí jen zařízení svých místností.
+
+## 0.102.0
+
+- Příprava na připojení aplikace doma bez internetu. Zatím je vypnutá a nic se nemění.
+
+## 0.101.0
+
+- Názvy světel, zásuvek a dalších prvků jde změnit přímo v aplikaci. Smí to jen správce domu.
+
+## 0.100.0
+
+- Doplněk si sám zapne volbu Watchdog, aby ho Home Assistant po pádu znovu spustil. Vypnout ji jde v nastavení
+  doplňku.
+
+## 0.99.0
+
+- Po výpadku internetu nebo proudu, s plným diskem i se špatně nastavenými hodinami se dům vrátí do normálu sám.
+
+## 0.98.0
+
+- Dům umí odkaz pro hosta, který ukáže jen vybraná zařízení, a odkaz jen ke čtení. V aplikaci se tahle volba
+  objeví s její novější verzí.
+
+## 0.97.0
+
+- Půdorys domu uvidí v aplikaci i ostatní členové, dítě a host jen své místnosti. Kreslit ho může dál jen
+  správce. Potřebuje novější Lussi v domě.
+
+## 0.96.2
+
+- Host v aplikaci nedostane seznam hlasových linek a hlasových zařízení domu.
+
+## 0.96.1
+
+- Host už v aplikaci nevidí kamery, kdo je doma, polohu telefonů ani kalendáře a nechodí mu upozornění domu.
+- Dítě nevidí kamery ani polohu.
+- Spínač, scéna nebo skript, který ovládá vrata, zámek nebo alarm, nejde z aplikace spustit ani novou cestou.
+  Dokud v nastavení doplňku nepotvrdíš, že seznam bezpečí navíc je úplný, jdou z aplikace jen spínače, které
+  správce převzal do Lussi.
+
+## 0.96.0
+
+- Beze změny, příprava na stránku pro hosta.
+
+## 0.95.1
+
+- Host už nemůže Lussi psát ani s ní mluvit z aplikace. Lussi by jinak splnila i povel pro místnosti, do
+  kterých host přístup nemá.
+
+## 0.95.0
+
+- Lussi v domě umí hledat v Apple Music a roboti se můžou přihlásit ke knihovně kartiček přes Lussi cloud.
+
+## 0.94.0
+
+- Dům bez vlastního klíče pro upozornění je může posílat do telefonů členů přes Lussi cloud. Telefon k tomu
+  potřebuje verzi aplikace, která se k upozorněním přes cloud umí přihlásit.
+
+## 0.93.0
+
+- Po přechodu na jiný kanál doplňku hlas dál používá nový doplněk, i když starý ještě zůstává nainstalovaný.
+
+## 0.92.0
+
+- Dítě může psát Lussi v aplikaci bez nastavení doplňku, jakmile dům má Lussi pro děti. Do té doby mu aplikace
+  řekne, že Lussi pro děti teď nejede.
+
+## 0.91.2
+
+- Během schváleného servisního tunelu je na centrále otevřený port 22022, na kterém se ale nikdo z domácí
+  sítě nepřihlásí. Po konci tunelu se port zavře.
+
+## 0.91.1
+
+- Po restartu Lussi core dostane dům aktuální seznam členů do pár minut, ne až za hodinu.
+
+## 0.91.0
+
+- Provozovatel uvidí, že se Supervisor centrály sám aktualizoval, a když něco přestane fungovat, pozná, jestli
+  za tím je nová verze Home Assistantu.
+
+## 0.90.0
+
+- Aplikace při otevření domu a procházení místností už nenaráží na limit centrály, takže se údaje místností
+  načtou celé a spojení se zbytečně neobnovuje.
+
+## 0.89.0
+
+- Technik Lussi se k centrále připojí jen tunelem, který schválíš v aplikaci, a jen na dobu jeho okna. Doplněk
+  SSH nemá port do sítě domu a mimo okno neběží.
+
+## 0.88.0
+
+- Opravy a vylepšení.
+
+## 0.87.0
+
+- Lussi core dostane adresy a tokeny agenta sama, bez úprav `secrets.yaml`.
+- Dětský agent a úlohy AI v domě bez vlastního klíče Anthropic běží přes Lussi cloud. Limity hlídá cloud podle
+  domácnosti.
+
+## 0.86.0
+
+- Dům bez vlastního klíče k převodu řeči může mluvit s Lussi přes Lussi cloud. Limity hlídá cloud podle domácnosti.
+
+## 0.85.2
+
+- Obrazovka Zařízení bez místnosti v aplikaci se načte i přes Lussi agenta.
+
+## 0.85.1
+
+- Když centrálu přepojíš do jiného portu nebo dostane od routeru jinou adresu, aplikace ji doma najde do minuty
+  bez restartu.
+
+## 0.85.0
+
+- Technik Lussi může po tvém schválení tunelu na dálku přečíst logy, restartovat doplňky a stáhnout diagnostiku
+  bez nastavování na centrále. SSH běží jen po dobu schváleného tunelu a do sítě domu nemá port.
+
+## 0.84.1
+
+- Když centrálu připojíš do jiné sítě, aplikace ji doma najde do minuty.
+- Zálohy na Google Drive nebo OneDrive obsahují i doplňky, takže z nich jde obnovit celá centrála.
+
+## 0.84.0
+
+- Hlas Lussi může na hlasových satelitech znít v plné kvalitě 24 kHz, až to podpoří i Lussi core.
+
 ## 0.83.0
 
 - Nový doplněk Lussi agent (zmrazený) pro pilotní domy, které jedou na pevné ověřené verzi a dostávají jen
