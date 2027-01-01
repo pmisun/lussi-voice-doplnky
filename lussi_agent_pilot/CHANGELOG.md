@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.111.0
+
+- Když Lussi hledá telefon nebo někdo volá o pomoc, telefon domu potvrdí, jestli opravdu zazvonil, i na dálku. Potřebuje
+  k tomu novou verzi aplikace a Lussi core.
+
 ## 0.110.0
 
 - U zásuvky, spínače nebo ventilátoru jde v aplikaci nastavit, jak běží, také přes Lussi, doma i na dálku. Podle toho
