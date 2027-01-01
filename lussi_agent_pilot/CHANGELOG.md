@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.112.0
+
+- Když máš v aplikaci víc domů, odpověď z upozornění půjde do domu, ze kterého přišlo. Potřebuje k tomu novou verzi
+  aplikace a Lussi core.
+
 ## 0.111.0
 
 - Když Lussi hledá telefon nebo někdo volá o pomoc, telefon domu potvrdí, jestli opravdu zazvonil, i na dálku. Potřebuje
