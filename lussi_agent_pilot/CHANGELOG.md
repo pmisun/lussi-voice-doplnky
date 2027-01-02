@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.117.0
+
+- Správce domu může z aplikace připojit ovladač, například Loxone, i na dálku. Ostatní členové ne.
+
 ## 0.116.0
 
 - Provozovatel uvidí, že hlášení domu o aktualizaci nejde přečíst a výsledek není známý.
