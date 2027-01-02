@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.114.0
+
+- Provozovatel se dozví, jak aktualizace dopadla, i když je hlášení domu příliš dlouhé.
+
 ## 0.113.0
 
 - Když při stahování aktualizace vypadne internet, doplněk ji zkusí stáhnout znovu do půl minuty, ne až za hodinu. Při

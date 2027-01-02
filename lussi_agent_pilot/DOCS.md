@@ -64,7 +64,7 @@ Agent jednou za hodinu (a hned, když cloud nové vydání ohlásí) zjistí v L
 vydání, a stáhne ho do
 `/share/lussi/aktualizace/k-instalaci/`. Nainstaluje ho dům sám v noci (2:00–4:30) po vlastní kontrole
 podpisu a obsahu. Agent nic neinstaluje, kromě první instalace (níže). Výsledek instalace (`stav.json` od domu) posílá agent beze změny
-do cloudu, aby provozovatel věděl, jak aktualizace dopadla; stejně hlásí i vlastní stav stahování. Když se
+do cloudu (hlášení nad 16 KB zkrátí na vydání, výsledek a kód), aby provozovatel věděl, jak aktualizace dopadla; stejně hlásí i vlastní stav stahování. Když se
 stahování přeruší nebo cloud neodpovídá, zkusí ho agent znovu za 30 s, 2 min a 10 min a pak zase po hodině; naváže
 tam, kde skončil. Stav stahování je v `/data/aktualizace_agent.json`
 (`docs/adr/0006-doruceni-aktualizaci.md` v repozitáři agenta).
