@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.115.0
+
+- Dítě si ve svém pokoji změní topení o stupeň. Host si ve své místnosti nastaví topení jako dospělý, kromě časů plánu.
+
 ## 0.114.0
 
 - Provozovatel se dozví, jak aktualizace dopadla, i když je hlášení domu příliš dlouhé.
