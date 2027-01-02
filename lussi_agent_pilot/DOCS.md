@@ -64,14 +64,15 @@ Agent jednou za hodinu (a hned, když cloud nové vydání ohlásí) zjistí v L
 vydání, a stáhne ho do
 `/share/lussi/aktualizace/k-instalaci/`. Nainstaluje ho dům sám v noci (2:00–4:30) po vlastní kontrole
 podpisu a obsahu. Agent nic neinstaluje, kromě první instalace (níže). Výsledek instalace (`stav.json` od domu) posílá agent beze změny
-do cloudu, aby provozovatel věděl, jak aktualizace dopadla; stejně hlásí i vlastní stav stahování. Stav
-stahování je na panelu a v `/data/aktualizace_agent.json`
+do cloudu, aby provozovatel věděl, jak aktualizace dopadla; stejně hlásí i vlastní stav stahování. Když se
+stahování přeruší nebo cloud neodpovídá, zkusí ho agent znovu za 30 s, 2 min a 10 min a pak zase po hodině; naváže
+tam, kde skončil. Stav stahování je v `/data/aktualizace_agent.json`
 (`docs/adr/0006-doruceni-aktualizaci.md` v repozitáři agenta).
 
 **První instalace Lussi core.** Když dům ještě nemá integraci Lussi core (`custom_components/naboo`), agent
 po stažení prvního vydání ověří jeho podpis, obsah a verzi Home Assistantu, pro kterou je, rozbalí jen integraci do `/config/custom_components/naboo`,
 restartuje Home Assistant a integraci přidá (bez tokenu TMDB, region CZ). Zbytek vydání pak nainstaluje Lussi
-core sama hned, ne až v noci. Výsledek je v panelu a v `/share/lussi/aktualizace/prvni-instalace.json`. Když
+core sama hned, ne až v noci. Panel ukazuje i stahování a kdy přijde další pokus, výsledek je v panelu a v `/share/lussi/aktualizace/prvni-instalace.json`. Když
 integrace už je, agent nic nedělá; každé další vydání instaluje dům. Kvůli tomu má doplněk zápis do
 konfigurace Home Assistantu, jinam než do `custom_components/naboo` ale nezapisuje
 (`docs/adr/0008-prvni-instalace-lussi-core.md` v repozitáři agenta).

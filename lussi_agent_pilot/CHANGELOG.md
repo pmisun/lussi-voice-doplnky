@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.113.0
+
+- Když při stahování aktualizace vypadne internet, doplněk ji zkusí stáhnout znovu do půl minuty, ne až za hodinu. Při
+  první instalaci to ukáže i na svém panelu.
+
 ## 0.112.0
 
 - Když máš v aplikaci víc domů, odpověď z upozornění půjde do domu, ze kterého přišlo. Potřebuje k tomu novou verzi
